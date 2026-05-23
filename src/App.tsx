@@ -1,10 +1,8 @@
 import { useState } from "react";
 import {
-  Sparkles, Crown, Heart, Brush, Scissors, Eye, Gem, Layers,
-  MapPin, Phone, MessageCircle, Mail, Calendar, Clock,
-  CheckCircle2, Star,
-  HeartIcon,
-  User,
+  Sparkles, Crown, Heart, Scissors, Eye, Gem, Layers,
+  MapPin, Phone, Mail, 
+  CheckCircle2, Star
 } from "lucide-react";
 import logo from "./assets/logo.png";
 import hero1 from "./assets/hero1.jpeg";
